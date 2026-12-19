@@ -127,5 +127,5 @@ On WSL or a machine without a display, MuJoCo renders offscreen with `MUJOCO_GL=
 
 The random seeds are fixed, so the numbers above are reproduced exactly.
 
-# smaller GIF for the README (ffmpeg comes with imageio[ffmpeg]):
-# ffmpeg -i results/rover_ekf.mp4 -vf "fps=12,scale=560:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=64[p];[b][p]paletteuse=dither=bayer" results/rover_ekf.gif
+smaller GIF for the README (ffmpeg comes with imageio[ffmpeg]):
+ffmpeg -i results/rover_ekf.mp4 -vf "fps=12,scale=560:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=64[p];[b][p]paletteuse=dither=bayer" results/rover_ekf.gif
